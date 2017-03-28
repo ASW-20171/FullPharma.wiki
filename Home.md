@@ -2,30 +2,30 @@
 
 ## MÓDULO 1 : Cuentas y Administración de Usuarios
 
-    - Registro de Usuarios
-    - Validaciones y permisos
-    - Mantenimiento de Usuarios
-
+    1.1 Registro de Usuarios
+    1.2 Validaciones y permisos
+    1.3 Mantenimiento de Usuarios
+    1.4 De
 ## MÓDULO 2: Almacén
 
-    - Registro de Productos
-    - Registro de Proveedores
-    - Registro de compras
+    2.1 Registro de Productos
+    2.2 Registro de Proveedores
+    2.3 Registro de compras
 
 
 ## MÓDULO 3: Atención
 
-    - Registro de clientes
-    - Registro de ventas
-    - Facturación
+    3.1 Registro de clientes
+    3.2 Registro de ventas
+    3.3 Facturación
 
 
 ## MÓDULO 4: Reportes
 
-    - Reporte de ventas por día, mes, año
-    - Reporte de Almacén 
-    - Productos en stock
-    - Reporte de clientes
+    4.1 Reporte de ventas por día, mes, año
+    4.2 Reporte de Almacén 
+    4.3 Productos en stock
+    4.4 Reporte de clientes
 
 
 # ARQUITECTURA
