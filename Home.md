@@ -14,7 +14,7 @@
  * Registro de compras
 
 
-## MÓDULO 3: Atención
+## MÓDULO 3: Ventas
 
  * Registro de clientes
  * Registro de ventas
